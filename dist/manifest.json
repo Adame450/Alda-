@@ -1,0 +1,26 @@
+{
+  "name": "Alda Study — Apprendre autrement",
+  "short_name": "Alda Study",
+  "description": "La plateforme éducative gratuite n°1 en France. Cours, exercices et examens du CP à la Terminale.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "categories": ["education"],
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
